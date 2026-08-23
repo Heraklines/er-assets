@@ -37,6 +37,8 @@ these credits when redistributing the corresponding game assets.
 | Slabberigus | Mikitari | Pitch credit applies to the supplied front/back/menu set. |
 | Tagela, Intangrowth | Bruno | Default supplied-collection attribution for the two-stage front/back sources; menu and shiny variants are derived. |
 | Verdant Lilligant, Mega Verdant Lilligant | KFWeagz | Artist handle embedded in the shared source-sheet filename; runtime crops and shiny variants are derived. |
+| Mega Golurk Y, Mega Skuntank, Mega Dodrio, Vantarrow, Chromighty, Temporal Skull, Quakersby, Guzzlord M, Mega Pyukumuku, Partner Rowlet, Partner Gimmighoul | BerNerd roster archive (individual sprite artists not recorded) | Front/back/menu sources supplied in the approved `Bum` roster archive; shiny variants are derived where the archive did not provide them. |
+| Partner Onix | BerNerd roster archive (Mega Carbonix source; individual sprite artist not recorded) | Original front/back geometry is preserved; the cyan Partner palette is deterministically transferred from the approved supplied reference. |
 
 Tier-2 and tier-3 shiny variants are derived from the credited source art using
 the project's triadic shiny renderer. Tier-4 variants use the project's Ultra
