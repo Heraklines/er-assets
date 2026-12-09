@@ -24,6 +24,18 @@
         "item-studio"
       ],
       "updatedAt": "2026-12-09T02:32:57.964Z"
+    },
+    "er_custom_new_passive_relic": {
+      "author": "amarkov",
+      "file": "images/items/custom/er_custom_new_passive_relic.png",
+      "key": "er_custom_new_passive_relic",
+      "label": "Sanguine Orb",
+      "license": "original",
+      "tags": [
+        "held",
+        "item-studio"
+      ],
+      "updatedAt": "2026-12-09T03:20:38.310Z"
     }
   }
 }
