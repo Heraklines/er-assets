@@ -25,6 +25,18 @@
       ],
       "updatedAt": "2026-12-09T02:32:57.964Z"
     },
+    "er_custom_new_held_item_3": {
+      "author": "amarkov",
+      "file": "images/items/custom/er_custom_new_held_item_3.png",
+      "key": "er_custom_new_held_item_3",
+      "label": "Mundane Glasses ",
+      "license": "original",
+      "tags": [
+        "held",
+        "item-studio"
+      ],
+      "updatedAt": "2026-12-09T04:35:08.395Z"
+    },
     "er_custom_new_passive_relic": {
       "author": "amarkov",
       "file": "images/items/custom/er_custom_new_passive_relic.png",
