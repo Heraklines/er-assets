@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "icons": {
+    "er_custom_new_held_item": {
+      "author": "amarkov",
+      "file": "images/items/custom/er_custom_new_held_item.png",
+      "key": "er_custom_new_held_item",
+      "label": "Thermal Coat",
+      "license": "original",
+      "tags": [
+        "held",
+        "item-studio"
+      ],
+      "updatedAt": "2026-12-09T01:52:27.307Z"
+    }
+  }
+}
