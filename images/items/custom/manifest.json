@@ -1,6 +1,18 @@
 {
   "version": 1,
   "icons": {
+    "er_custom_new_consumable": {
+      "author": "amarkov",
+      "file": "images/items/custom/er_custom_new_consumable.png",
+      "key": "er_custom_new_consumable",
+      "label": "Radiant Seed",
+      "license": "original",
+      "tags": [
+        "held",
+        "item-studio"
+      ],
+      "updatedAt": "2026-12-09T08:46:37.701Z"
+    },
     "er_custom_new_held_item": {
       "author": "amarkov",
       "file": "images/items/custom/er_custom_new_held_item.png",
