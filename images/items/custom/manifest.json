@@ -25,6 +25,18 @@
       ],
       "updatedAt": "2026-12-09T08:53:53.625Z"
     },
+    "er_custom_new_consumable_3": {
+      "author": "amarkov",
+      "file": "images/items/custom/er_custom_new_consumable_3.png",
+      "key": "er_custom_new_consumable_3",
+      "label": "Storm seed",
+      "license": "original",
+      "tags": [
+        "held",
+        "item-studio"
+      ],
+      "updatedAt": "2026-12-09T09:10:17.274Z"
+    },
     "er_custom_new_held_item": {
       "author": "amarkov",
       "file": "images/items/custom/er_custom_new_held_item.png",
