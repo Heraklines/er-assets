@@ -37,6 +37,18 @@
       ],
       "updatedAt": "2026-12-09T04:35:08.395Z"
     },
+    "er_custom_new_held_item_4": {
+      "author": "amarkov",
+      "file": "images/items/custom/er_custom_new_held_item_4.png",
+      "key": "er_custom_new_held_item_4",
+      "label": "sword of the first sun",
+      "license": "original",
+      "tags": [
+        "held",
+        "item-studio"
+      ],
+      "updatedAt": "2026-12-09T05:44:03.508Z"
+    },
     "er_custom_new_passive_relic": {
       "author": "amarkov",
       "file": "images/items/custom/er_custom_new_passive_relic.png",
