@@ -1,0 +1,82 @@
+name: Sync er-assets to Cloudflare R2
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Sync mode (delta = latest commit diff, full = reconcile entire repo)
+        required: false
+        default: full
+        type: choice
+        options:
+          - full
+          - delta
+
+concurrency:
+  group: sync-er-assets-r2
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'Heraklines/er-assets'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out er-assets
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+
+      - name: Set up Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Sync changed files to R2
+        env:
+          ER_ASSETS_SYNC_URL: ${{ secrets.ER_ASSETS_SYNC_URL }}
+          ER_ASSETS_SYNC_SECRET: ${{ secrets.ER_ASSETS_SYNC_SECRET }}
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_MODE: ${{ inputs.mode }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "${INPUT_MODE:-full}" = "full" ]; then
+            node scripts/sync-r2.mjs --full . --concurrency 48 --prune
+            exit 0
+          fi
+
+          BASE="$BEFORE_SHA"
+          if [ -z "$BASE" ] || [ "$BASE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "${BASE}^{commit}" 2>/dev/null; then
+            BASE="HEAD~1"
+          fi
+
+          : > /tmp/r2-upload.txt
+          : > /tmp/r2-delete.txt
+          git diff --name-status -z "$BASE" "$AFTER_SHA" | node -e '
+            const fs = require("node:fs");
+            const parts = fs.readFileSync(0, "utf8").split("\0").filter(Boolean);
+            const up = [], del = [];
+            for (let i = 0; i < parts.length; ) {
+              const st = parts[i++];
+              if (st.startsWith("R") || st.startsWith("C")) {
+                const from = parts[i++], to = parts[i++];
+                if (st.startsWith("R") && from) del.push(from);
+                if (to) up.push(to);
+              } else {
+                const p = parts[i++];
+                if (st === "D") del.push(p);
+                else up.push(p);
+              }
+            }
+            fs.writeFileSync("/tmp/r2-upload.txt", up.join("\n") + (up.length ? "\n" : ""));
+            fs.writeFileSync("/tmp/r2-delete.txt", del.join("\n") + (del.length ? "\n" : ""));
+            console.log(`Diff ${process.env.BASE || ""}: ${up.length} upload(s), ${del.length} delete(s)`);
+          '
+
+          node scripts/sync-r2.mjs --delta . --upload /tmp/r2-upload.txt --delete /tmp/r2-delete.txt --concurrency 32
