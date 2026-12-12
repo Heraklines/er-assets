@@ -52,7 +52,7 @@ the attribution of their source sprite.
 | Burrowing Bastion | CDRX73 | Credited. |
 | Chimelody | cinnayvalov | Credited; marked design items must not change. |
 | Mega Clawitzer | not recorded | Source not recorded on the board. |
-| Clockwork Swadloon, Clockwork Leavanny | GameMan654 (sprites), LaserCraft32 (design) | Smogon Sprite Project base. |
+| Clockwork Sewaddle, Clockwork Swadloon, Clockwork Leavanny, Mega Clockwork Leavanny | GameMan654 (sprites), LaserCraft32 (design) | Smogon Sprite Project base. |
 | Cosmoink | cinnayvalov | Credited; marked stats, types, abilities and evolution must stay. |
 | Creteror | JorgeBurgos, KajiAtsui | From another fan game (Pokemon Vanguard); not cleared. |
 | Crookegoon | CDRX73 | Credited. |
@@ -90,3 +90,4 @@ the attribution of their source sprite.
 | Mega Typhlosion Y | KFWeagz | Permission not stated. |
 | Mega Vanilluxe X | KFWeagz | Placeholder art; clearance not stated. |
 | Wolfman, Warwolf | PansyGumPKMN | Fan redo of a beta design; permission not stated. |
+| Mega Lopunny Z | NanaelJustice (sprites), Earthretha (design) | Credited. |
