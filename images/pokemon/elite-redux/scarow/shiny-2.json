@@ -4,8 +4,8 @@
       "image": "shiny-2.png",
       "format": "RGBA8888",
       "size": {
-        "w": 144,
-        "h": 144
+        "w": 124,
+        "h": 134
       },
       "scale": 1,
       "frames": [
@@ -14,20 +14,20 @@
           "rotated": false,
           "trimmed": false,
           "sourceSize": {
-            "w": 144,
-            "h": 144
+            "w": 124,
+            "h": 134
           },
           "spriteSourceSize": {
             "x": 0,
             "y": 0,
-            "w": 144,
-            "h": 144
+            "w": 124,
+            "h": 134
           },
           "frame": {
             "x": 0,
             "y": 0,
-            "w": 144,
-            "h": 144
+            "w": 124,
+            "h": 134
           }
         }
       ]
