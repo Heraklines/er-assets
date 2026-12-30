@@ -91,3 +91,4 @@ the attribution of their source sprite.
 | Mega Vanilluxe X | KFWeagz | Placeholder art; clearance not stated. |
 | Wolfman, Warwolf | PansyGumPKMN | Fan redo of a beta design; permission not stated. |
 | Mega Lopunny Z | NanaelJustice (sprites), Earthretha (design) | Credited. |
+| Mega Frosmoth | not recorded | Source and permission not stated. Shiny colours made from the original sprites. |
