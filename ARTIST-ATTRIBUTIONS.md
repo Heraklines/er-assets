@@ -91,3 +91,4 @@ the attribution of their source sprite.
 | Mega Vanilluxe X | KFWeagz | Placeholder art; clearance not stated. |
 | Wolfman, Warwolf | PansyGumPKMN | Fan redo of a beta design; permission not stated. |
 | Mega Lopunny Z | NanaelJustice (sprites), Earthretha (design) | Credited. |
+| Elite Redux 2.65-final Pokemon, Megas and forms (47) | Elite Redux team | Taken from the Elite Redux 2.65 game data through ER-nextdex by ForwardFeed. Shiny tiers 2 and 3 are generated recolours. |
